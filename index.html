@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nuestra graduación · Administración 2023–2027</title>
+<meta name="description" content="Invitación y anuario digital de la Licenciatura en Administración, generación 2023–2027.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#120d0e">
+<meta property="og:title" content="Nuestra graduación · Administración 2023–2027">
+<meta property="og:description" content="Sábado 10 de julio de 2027. Abre las puertas y déjanos una dedicatoria.">
+<meta property="og:image" content="assets/compartir.jpg">
+<link rel="icon" type="image/webp" href="assets/r/sello.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700&family=Marcellus&display=swap">
+<link rel="stylesheet" href="estilos.css?v=3">
+<link rel="preload" as="image" href="assets/puertas-inicio.webp">
+</head>
+<body class="cerrado">
+<div id="columna">
+  <video id="fondo" muted loop playsinline preload="none" poster="assets/fondo-inicio.webp" aria-hidden="true" tabindex="-1"></video>
+  <main id="invitacion" inert>
+    <header id="portada">
+      <div id="muro" role="group" aria-label="Retratos de la generación. Toca uno para abrir su página."></div>
+      <div class="rotulo">
+        <h1><span>Nuestra</span>Graduación</h1>
+        <p class="carrera" data-t="carrera"></p>
+        <img class="separador" src="assets/r/separador.webp" alt="" width="800" height="111">
+        <div id="cuenta" role="timer" aria-label="Cuenta regresiva"></div>
+        <p class="ayuda">Toca una cara para conocer su historia</p>
+      </div>
+    </header>
+
+    <section class="rosa cita"><img class="arte ap" src="assets/r/diploma.webp" alt="" loading="lazy" width="700" height="394"><p class="lema ap">Cuatro años, catorce historias y una sola noche para celebrarlas.</p><p class="ap">Queremos que estés ahí.</p></section>
+
+    <section class="noche"><h2 class="ap">Guarda la fecha</h2><p class="ap" id="pista">Jala el sello hacia la derecha.</p>
+      <div class="ap marco"><div id="fecha"><p id="f-dia">10</p><p id="f-mes">julio 2027</p><p id="f-sem">Sábado, 6:00 p.m.</p><div id="tela" aria-hidden="true"></div><button id="jala" aria-label="Descubrir la fecha"><img src="assets/r/sello.webp" alt="" draggable="false" width="360" height="360"></button></div></div>
+      <p id="f-lista" aria-live="polite"></p></section>
+
+    <div id="lugares"></div>
+
+    <section class="rosa" id="anuario"><img class="arte chica ap" src="assets/r/libro.webp" alt="" loading="lazy" width="600" height="732"><h2 class="ap">El anuario</h2><p class="ap">Desliza, toca un retrato y déjale una dedicatoria.</p>
+      <div id="pasarela" class="ap" tabindex="0" aria-label="Retratos del anuario"></div>
+      <h3 class="ap">Busca por nombre</h3><div id="indice" class="ap"></div></section>
+
+    <section class="noche"><h2 class="ap">Así será la noche</h2><ol id="programa"></ol></section>
+
+    <section class="rosa"><h2 class="ap">Vestimenta de gala</h2><div class="pares ap"><div><img src="assets/r/vestido.webp" alt="Vestido largo color rosa" loading="lazy" width="440" height="532"><h3>Vestido largo</h3></div><div><img src="assets/r/traje.webp" alt="Traje negro con moño rosa" loading="lazy" width="440" height="545"><h3>Traje oscuro</h3></div></div><p class="ap">Los colores de la noche: negro, rosa palo y oro rosa.</p></section>
+
+    <section class="noche" id="confirmar"><h2 class="ap">¿Nos acompañas?</h2><p class="ap">Desliza el birrete antes del <span data-t="confirmarAntes"></span>.</p>
+      <div class="desliza ap"><span id="et-no">No podré</span><div id="riel" role="slider" tabindex="0" aria-label="Tu respuesta" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="0" aria-valuetext="Sin responder"><img src="assets/r/perilla.webp" alt="" draggable="false" width="160" height="160"></div><span id="et-si">Sí, ahí estaré</span></div>
+      <form id="rsvp" hidden><p class="respuesta" id="respuesta" aria-live="polite"></p>
+        <label for="r-nombre">Tu nombre</label><input id="r-nombre" required maxlength="80" autocomplete="name" placeholder="Nombre completo">
+        <div id="solo-si"><label for="r-cuantos">¿Cuántas personas asistirán?</label><select id="r-cuantos"><option>1 persona</option><option>2 personas</option><option>3 personas</option><option>4 personas</option><option>5 personas</option></select></div>
+        <button class="btn" type="submit">Enviar respuesta</button><p class="chico">Se abrirá WhatsApp con tu mensaje listo.</p></form></section>
+
+    <section class="rosa cierre"><img class="sello ap" src="assets/r/sello.webp" alt="" loading="lazy" width="360" height="360"><h2 class="ap">Gracias por ser parte de esto</h2><button class="btn ap" id="compartir">Compartir invitación</button></section>
+    <section class="crema marca"><p>¿Te gustó esta invitación?</p><img src="assets/r/logo-invita.webp" alt="Invita Xalapa, invitaciones digitales" loading="lazy"><a class="btn" href="https://invitaxalapa.jorge-arreola-fotografia.com/" target="_blank" rel="noopener">Quiero la mía</a></section>
+  </main>
+
+  <div id="pagina" role="dialog" aria-modal="true" aria-labelledby="p-nombre" hidden>
+    <div class="p-barra"><button id="p-cerrar" aria-label="Volver a la invitación">‹ Volver</button><span id="p-num"></span><button id="p-comp">Compartir</button></div>
+    <div id="p-hoja">
+      <figure><img id="p-foto" alt=""><button class="lupa" id="ver-foto" aria-label="Ampliar el retrato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.8v5.4M7.8 10.5h5.4"/></svg></button><button id="p-ant" aria-label="Página anterior">‹</button><button id="p-sig" aria-label="Página siguiente">›</button></figure>
+      <h2 id="p-nombre"></h2><p class="p-carrera" data-t="carrera"></p>
+      <blockquote id="p-frase"></blockquote>
+      <p class="rol">Lo que nadie va a olvidar</p><p class="recuerdo" id="p-recuerdo"></p>
+      <h3>Dedicatorias</h3><p class="chico" id="p-ej">Textos de ejemplo para esta muestra.</p><div id="p-dedi"></div>
+      <form id="dedica"><h3 id="d-tit"></h3><label for="d-texto">Tu mensaje</label><textarea id="d-texto" required maxlength="240" rows="4" placeholder="Escribe algo que quiera guardar siempre"></textarea>
+        <label for="d-de">Quién lo firma</label><input id="d-de" required maxlength="50" placeholder="Tu nombre o cómo te dice"><button class="btn" type="submit">Dejar dedicatoria</button><p class="chico" id="d-nota" aria-live="polite"></p></form>
+    </div>
+  </div>
+
+  <button id="musica" aria-label="Reproducir música" aria-pressed="false" hidden><i></i><i></i><i></i><i></i></button><audio id="cancion" loop preload="none" src="assets/cancion.mp3"></audio>
+  <div id="entrada"><div class="escena"><img src="assets/puertas-inicio.webp" alt="Puertas negras con el año 2027 y un listón rosa con sello"><video id="sobre" muted playsinline preload="auto" src="assets/puertas.mp4" aria-hidden="true" tabindex="-1"></video><button id="abrir" aria-label="Abrir la invitación"></button></div><p id="para" hidden></p><p class="guia">Toca el sello</p><button id="saltar">Saltar</button></div>
+</div>
+<div id="visor" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden><img id="v-img" alt="" draggable="false"><p id="v-guia">Separa dos dedos para acercar</p><button id="v-cerrar">Cerrar</button><button id="v-ant" aria-label="Foto anterior">‹</button><button id="v-menos" aria-label="Alejar">−</button><button id="v-mas" aria-label="Acercar">+</button><button id="v-sig" aria-label="Foto siguiente">›</button></div>
+<noscript>Esta invitación necesita JavaScript para mostrarse.</noscript>
+<script src="config.js?v=1"></script><script src="alumnos.js?v=1"></script><script src="app.js?v=3"></script>
+</body>
+</html>
